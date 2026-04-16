@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إضافة كورس - Personal Course Organizer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2>📚 PCO</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="my-courses.html" class="nav-link">كورساتي</a></li>
+                    <li><a href="add-course.html" class="nav-link active">إضافة كورس</a></li>
+                    <li><a href="contact.html" class="nav-link">تواصل</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>إضافة كورس جديد</h1>
+                <p class="subtitle">املأ البيانات التالية</p>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <div class="container">
+                <form class="course-form" id="courseForm">
+                    <div class="form-group">
+                        <label for="courseName">اسم الكورس</label>
+                        <input type="text" id="courseName" name="courseName" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="instructor">اسم المحاضر</label>
+                        <input type="text" id="instructor" name="instructor" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="hours">الساعات المعتمدة</label>
+                        <input type="number" id="hours" name="hours" min="1" max="200" required>
+                        <span class="input-unit">ساعة</span>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="notes">ملاحظات</label>
+                        <textarea id="notes" name="notes" rows="4" placeholder="اكتب ملاحظاتك هنا..."></textarea>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-large">حفظ الكورس</button>
+                        <a href="my-courses.html" class="btn btn-outline btn-large">رجوع للكورسات</a>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2026 Personal Course Organizer. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
