@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>إضافة كورس جديد</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><h2>Course Organizer</h2></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="courses.html">كورساتي</a></li>
+                <li><a href="add-course.html">إضافة كورس</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>سجل كورس جديد يا هندسة</h2>
+        <div class="form-container">
+            <form>
+                <div class="form-group">
+                    <label>اسم الكورس</label>
+                    <input type="text" placeholder="مثلاً: تطوير المواقع" required>
+                </div>
+                <div class="form-group">
+                    <label>المحاضر</label>
+                    <input type="text" placeholder="اسم الدكتور" required>
+                </div>
+                <div class="form-group">
+                    <label>الساعات المعتمدة</label>
+                    <input type="number" placeholder="عدد الساعات">
+                </div>
+                <div class="form-group">
+                    <label>ملاحظات</label>
+                    <textarea rows="4" placeholder="اكتب ملاحظاتك هنا..."></textarea>
+                </div>
+                <button type="submit">حفظ الكورس في القائمة</button>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <p>تم تصميمه بواسطة حسام حمدي &copy; 2026</p>
+    </footer>
+</body>
+</html>
